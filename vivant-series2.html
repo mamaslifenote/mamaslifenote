@@ -212,19 +212,27 @@ footer{text-align:center;padding:28px;border-top:1px solid #e9e5dc;color:#888;fo
 .likebox{background:#fff;border:1px solid #ebe6dc;border-radius:18px;padding:22px 26px;margin-top:24px}.like-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.like-btn{appearance:none;border:1px solid #e2d9d0;background:#fff;border-radius:999px;padding:10px 18px;font-size:16px;cursor:pointer}.like-btn.liked{background:#fff2f4;border-color:#efb7c1}.like-count{font-weight:700}.like-msg{font-size:13px;color:#777;margin-top:8px}
 .sort-controls{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}.sort-controls button{border:1px solid #d9d4c9;background:#fff;padding:9px 14px;border-radius:999px;font-size:14px;cursor:pointer}.sort-controls button.active{font-weight:700;background:#f0eee8}
 .sort-controls{font-size:16px;line-height:1.75;color:#2f3331}
+.site-header nav a{white-space:nowrap;text-decoration:none}
+.breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.tags a.tag,.tags a.tag:hover,.tags a.tag:focus-visible{text-decoration:none}
+.episode-link{background:#fff;border:1px solid #e5ddd2;border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;text-decoration:none}
+.episode-link.character-card{display:block;border-left:4px solid #000;margin-bottom:22px;text-decoration:none}
+.character-card:hover,.character-card:focus-visible{text-decoration:none;border-color:#9a8271;border-left-color:#000}
+.character-card h2{font-size:20px;margin:0 0 5px}
+.character-card p{font-size:13px;color:#707070;margin:0}
+@media(max-width:650px){.character-card h2{font-size:17px}}
 </style>
 </head>
 <body>
-<header><div class="nav"><a class="brand" href="index.html">Mama's LIFE NOTE</a><nav>
-<a href="index.html">🏠 ホーム</a><a href="garden.html">🌿 庭・植物</a><a href="#">🎬 映画</a><a href="drama.html">📺 ドラマ</a><a href="#">📚 本・小説</a>
-</nav></div></header>
+<header class="site-header"><div class="nav"><a class="brand" href="index.html">Mama's LIFE NOTE</a><nav aria-label="サイトのメインメニュー"><a href="index.html">🏠 ホーム</a><a href="garden.html">🌿 庭・植物・蝶</a><a href="travel.html">🧳 旅行・思い出・日記</a><a href="movies.html">🎬 映画</a><a href="drama.html">📺 ドラマ</a><a href="books.html">📚 本・小説</a><a href="tags.html">🏷️ タグ</a></nav></div></header>
 <main>
-<div class="breadcrumb"><a href="index.html">ホーム</a> ＞ <a href="drama.html">ドラマ</a> ＞ <a href="vivant.html">VIVANT</a> ＞ シリーズ2</div>
+<div class="breadcrumb" role="navigation" aria-label="ページ上部の現在位置表示"><a href="index.html">ホーム</a> ＞ <a href="drama.html">ドラマ</a> ＞ <a href="vivant.html">VIVANT</a> ＞ <span aria-current="page">シリーズ2</span></div>
 <section class="hero">
 <h1>VIVANT シリーズ2</h1>
 <p>各話のあらすじ・人物関係・伏線・考察を、見返しながら分かりやすく整理していきます。</p>
-<div class="tags"><span class="tag">VIVANT</span><span class="tag">シリーズ2</span><span class="tag">あらすじ</span><span class="tag">伏線</span><span class="tag">考察</span><span class="tag">人物関係</span></div>
+<div class="tags"><a class="tag" href="tags.html?tag=VIVANT">VIVANT</a><a class="tag" href="tags.html?tag=%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA2">シリーズ2</a><a class="tag" href="tags.html?tag=%E3%81%82%E3%82%89%E3%81%99%E3%81%98">あらすじ</a><a class="tag" href="tags.html?tag=%E4%BC%8F%E7%B7%9A">伏線</a><a class="tag" href="tags.html?tag=%E8%80%83%E5%AF%9F">考察</a><a class="tag" href="tags.html?tag=%E4%BA%BA%E7%89%A9%E9%96%A2%E4%BF%82">人物関係</a></div>
 </section>
+<a class="episode-link character-card" href="vivant-series2-characters.html"><div><h2>VIVANT シリーズ2｜登場人物</h2><p>別班員5人の拉致事件から、野崎の潜入捜査、ジャミーンをめぐる秘密まで。シリーズ2の主要人物と、そのつながりをまとめました。</p><div class="go">シリーズ2の登場人物を見る →</div></div></a>
 <div class="sort-controls" aria-label="放送日順の並び替え"><span class="sort-label">放送日順：</span><button type="button" id="sort-desc" class="active" aria-pressed="true">新しいのが上</button><button type="button" id="sort-asc" aria-pressed="false">古いのが上</button></div>
 <section class="episode-list">
 <a class="episode" href="vivant-s2-ep14.html"><img class="thumb" src="vivant-s2-ep14-thumb.png" alt="VIVANT 第2シリーズ第14話（第24話）のあらすじ・人物関係・伏線・考察の総合ガイド。左から乃木憂助、野崎守、柚木薫" width="1536" height="1024" decoding="async"><div><div class="meta">第24話・2026年11月8日放送・ドラマ最終話</div><h2>第14話｜核融合データの発見と作戦の真相、柚木薫の違和感</h2><p>タイラン邸の急転、野崎守と劉銘軒の共闘、アド砂漠の核融合データ、柚木薫の違和感、映画へ続く謎を整理します。</p><div class="go">第14話を見る →</div></div></a>
