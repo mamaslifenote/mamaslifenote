@@ -66,6 +66,18 @@ a.series-feature:hover h2,a.series-feature:focus-visible h2 {text-decoration:und
 .series-description [id] {scroll-margin-top:9rem}
 </style>
 <style>.book-tags a.book-tag:hover,.book-tags a.book-tag:focus{text-decoration:none}</style>
+
+<style>
+.kusuriya-thumb {display:block; width:clamp(98px, 20vw, 140px); flex:none; text-align:center}
+.kusuriya-thumb img {display:block; width:100%; height:auto; border-radius:8px}
+.kusuriya-thumb-credit {display:block; margin-top:4px; color:#4f5e51; font-size:10px; font-weight:400; line-height:1.25}
+.book-tags a.book-tag, .book-tags a.book-tag:hover, .book-tags a.book-tag:focus-visible {display:inline-block; text-decoration:none}
+</style>
+<style>
+a.series-feature-with-image {display:flex; align-items:center; gap:clamp(12px, 3vw, 24px)}
+.series-feature-text {min-width:0}
+@media(max-width:520px){a.series-feature-with-image {padding:12px}.series-feature-with-image h2{font-size:16px}}
+</style>
 </head>
 <body>
 <header><div class="nav"><a class="brand" href="index.html">Mama's LIFE NOTE</a><nav><a href="index.html">🏠 ホーム</a><a href="garden.html">🌿 庭・植物・蝶</a><a href="travel.html">🧳 旅行・思い出・日記</a><a href="movies.html">🎬 映画</a><a href="drama.html">📺 ドラマ</a><a href="books.html">📚 本・小説</a></nav></div></header>
@@ -75,9 +87,9 @@ a.series-feature:hover h2,a.series-feature:focus-visible h2 {text-decoration:und
 <p>日向夏さんの小説『薬屋のひとりごと』を、巻ごとにまとめています。</p>
 <p id="kusuriya-author"><span class="label">著者：</span>日向夏（ひゅうが なつ）</p><p id="kusuriya-publisher"><span class="label">文庫：</span>ヒーロー文庫</p><p><span class="label">第1巻発売日：</span>2014年8月29日</p><p class="summary" id="kusuriya-summary"><span class="label">概要：</span>薬師の猫猫（マオマオ）が、薬と毒の知識を頼りに後宮や宮廷の謎を解く宮廷ミステリー。</p>
 </div></section>
-<a class="series-feature" href="kusuriya-no-hitorigoto-characters.html" aria-labelledby="series-characters"><h2 id="series-characters">登場人物</h2><p>原作小説に登場する人物と、その関係を紹介します。</p></a>
-<a class="series-feature" href="kusuriya-no-hitorigoto-namochi.html"><h2>名持ちの一族</h2><p>皇帝から一字を授けられた家を、円の図と一族ごとの説明で紹介します。</p></a>
-<a class="series-feature" href="kusuriya-no-hitorigoto-shisui-family-tree.html"><h2>子の一族の家系図 ― 皇族の血を引く子翠（翠苓）と異母妹・楼蘭</h2><p>第４巻で楼蘭が母・神美に真実を語る</p></a>
+<a class="series-feature series-feature-with-image" href="kusuriya-no-hitorigoto-characters.html" aria-labelledby="series-characters"><span class="kusuriya-thumb"><img src="kusuriya-maomao-saito-moon-poppy.webp" width="320" height="320" alt="月と芥子の花の銀簪をつけた西都風の猫猫（マオマオ）" decoding="async" loading="lazy"><small class="kusuriya-thumb-credit">© Mama’s LIFE NOTE</small></span><div class="series-feature-text"><h2 id="series-characters">登場人物</h2><p>原作小説に登場する人物と、その関係を紹介します。</p></div></a>
+<a class="series-feature series-feature-with-image" href="kusuriya-no-hitorigoto-namochi.html"><span class="kusuriya-thumb"><img src="kusuriya-namochi-no-ichizoku.png" width="1000" height="810" alt="名持ちの一族を円で整理した図" decoding="async" loading="lazy"><small class="kusuriya-thumb-credit">© Mama’s LIFE NOTE</small></span><div class="series-feature-text"><h2>名持ちの一族</h2><p>皇帝から一字を授けられた家を、円の図と一族ごとの説明で紹介します。</p></div></a>
+<a class="series-feature series-feature-with-image" href="kusuriya-no-hitorigoto-shisui-family-tree.html"><span class="kusuriya-thumb"><img src="kusuriya-shisui-family-tree-approved.webp" width="1760" height="1660" alt="子翠（翠苓）と楼蘭のつながりを示す子の一族の家系図" decoding="async" loading="lazy"><small class="kusuriya-thumb-credit">© Mama’s LIFE NOTE</small></span><div class="series-feature-text"><h2>子の一族の家系図 ― 皇族の血を引く子翠（翠苓）と異母妹・楼蘭</h2><p>第４巻で楼蘭が母・神美に真実を語る</p></div></a>
 <div class="sort-box" aria-label="発売日順の並び替え">
 <span class="sort-label">発売日順：</span>
 <button class="sort-btn active" type="button" data-order="desc" aria-pressed="true">新しいのが上</button>
@@ -101,7 +113,7 @@ a.series-feature:hover h2,a.series-feature:focus-visible h2 {text-decoration:und
 <a class="book-card" data-date="2015-01-31" href="kusuriya-no-hitorigoto-vol2.html" style="color:inherit;text-decoration:none"><div class="info"><h2>薬屋のひとりごと（２）</h2><p><span class="label">著者：</span>日向夏（ひゅうが なつ）</p><p><span class="label">第2巻発売日：</span><time datetime="2015-01-31">2015年1月31日</time></p><p class="summary"><span class="label">概要：</span>壬氏のもとで外廷に勤めることになった猫猫は、宮廷で相次ぐ不可解な事件に挑む。</p></div></a>
 <a class="book-card" data-date="2014-08-29" href="kusuriya-no-hitorigoto-vol1.html" style="color:inherit;text-decoration:none"><div class="info"><h2>薬屋のひとりごと（１）</h2><p><span class="label">著者：</span>日向夏（ひゅうが なつ）</p><p><span class="label">第1巻発売日：</span><time datetime="2014-08-29">2014年8月29日</time></p><p class="summary"><span class="label">概要：</span>後宮で下働きをする猫猫は、皇帝の御子たちが相次いで衰弱する原因を調べ始める。</p></div></a>
 </section>
-<div class="book-tags" aria-label="タグ"><a class="book-tag" href="tags.html?tag=%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8">薬屋のひとりごと</a><a class="book-tag" href="tags.html?tag=%E6%97%A5%E5%90%91%E5%A4%8F">日向夏</a><a class="book-tag" href="tags.html?tag=%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E6%96%87%E5%BA%AB">ヒーロー文庫</a><a class="book-tag" href="tags.html?tag=%E6%9C%AC%E3%83%BB%E5%B0%8F%E8%AA%AC">本・小説</a><a class="book-tag" href="tags.html?tag=%E5%AE%AE%E5%BB%B7%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC">宮廷ミステリー</a></div>
+<div class="book-tags" aria-label="タグ"><a class="book-tag" href="tags.html?tag=%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8">薬屋のひとりごと</a><a class="book-tag" href="tags.html?tag=%E6%97%A5%E5%90%91%E5%A4%8F">日向夏</a><a class="book-tag" href="tags.html?tag=%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E6%96%87%E5%BA%AB">ヒーロー文庫</a><a class="book-tag" href="tags.html?tag=%E6%9C%AC%E3%83%BB%E5%B0%8F%E8%AA%AC">本・小説</a><a class="book-tag" href="tags.html?tag=%E5%AE%AE%E5%BB%B7%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC">宮廷ミステリー</a><a class="book-tag" href="tags.html">すべての記事</a></div>
 <div class="article-footer" aria-label="いいね"><div class="like-row"><button type="button" class="like-button" id="likeButton">♡ いいね</button><span><span id="likeCount">0</span> 件</span></div><p id="likeMessage" class="like-message" aria-live="polite"></p></div>
 <p class="back-link"><a href="books-series.html">← シリーズ 本・小説へ戻る</a></p>
 <a class="series-feature" href="kusuriya-no-hitorigoto-anime-music.html"><h2>TVアニメの主題歌</h2><p>『薬屋のひとりごと』のオープニングとエンディングを、放送順に公式映像付きで紹介します。</p></a>
