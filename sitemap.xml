@@ -1708,7 +1708,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/tags.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/blueberry-climax-20260905.html</loc>
@@ -2210,7 +2210,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-series.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-vol1-cover.png</ns1:loc>
     </ns1:image>
@@ -2226,6 +2226,7 @@
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-imperial-family-tree.webp</ns1:loc>
     </ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-world-map.png</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-namochi.html</loc>
@@ -2236,7 +2237,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-characters.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-maomao-saito-moon-poppy.webp</ns1:loc>
     </ns1:image>
@@ -2266,7 +2267,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-anime-music.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/hanabishi-fusai-no-taimacho-vol2.html</loc>
@@ -2285,14 +2286,14 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-imperial-family-tree.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-imperial-family-tree.webp</ns1:loc>
     </ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-aduo-bloodline.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-aduo-bloodline-family-tree.webp</ns1:loc>
     </ns1:image>
@@ -2300,5 +2301,10 @@
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-vol4.html</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-world-map.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-world-map.png</ns1:loc></ns1:image>
   </url>
 </urlset>
