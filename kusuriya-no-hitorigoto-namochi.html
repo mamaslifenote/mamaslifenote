@@ -91,7 +91,7 @@
 <li><strong>子の一族</strong> ― 子昌、神美、楼蘭（子翠）、翠苓、趙迂。小説第5巻・第一話「蝗」の時点では、反乱により一族としては滅んでいます。</li>
 <li><strong>丑の一族</strong> ― 丑喜。名持ちの一族が集まる会合を始めた家で、代々その取りまとめを担っています。第14巻では丑喜が別邸で客を迎えます。</li>
 <li><strong>寅の一族</strong> ― 十二支の「寅」に当たる枠です。小説での主な人物や一族の役割は確認できていません。</li>
-<li><strong>卯の一族</strong> ― 里樹妃、卯柳。里樹妃の母方の実家に当たる古参の名家で、父の卯柳は婿入りしています。</li>
+<li id="family-u"><strong>卯の一族</strong> ― 里樹妃、卯柳。里樹妃の母方の実家に当たる古参の名家で、父の卯柳は婿入りしています。</li>
 <li><strong>辰の一族</strong> ― 第14巻の名持ちの会合に登場する古参の家。六代前の皇帝の時代、直系に男子がいなかった辰家は、臣籍降下した元東宮を迎えた。辰家の男子は皇族の男系の血を引くが、皇位継承権はない。父帝が元東宮に贈った、玉を持つ金の龍の置物を家宝としていた。蔵の火事でその行方が分からなくなり、先代当主が卯の一族に盗まれたと疑ったことから、かつて親交のあった両家の間に確執が生じた。また、一族の男性が姚に恋文を送り続け、困った姚を助けるために羅半の兄が動く。</li>
 <li><strong>巳の一族</strong> ― 雀。雀の出身に関わる古参の家で、原作ウェブ版「後継者」では、桃美がその一族について馬良に語ります。</li>
 <li><strong>馬の一族</strong> ― 高順、桃美、麻美、馬良、馬閃。十二支の「午」に当たり、皇族の護衛を担う家です。</li>
@@ -113,3 +113,4 @@
 </main>
 <script>(function(){const ARTICLE_ID='kusuriya-no-hitorigoto-namochi';const SUPABASE_URL='https://bbyauxdtoorummtgnkzj.supabase.co';const SUPABASE_KEY='sb_publishable_8_Zj5218vMCffmxKOenXCA_K6VtrlPQ';const btn=document.getElementById('likeButton'),count=document.getElementById('likeCount'),msg=document.getElementById('likeMessage');const likedKey='liked:'+ARTICLE_ID;async function loadLike(){try{const r=await fetch(SUPABASE_URL+'/rest/v1/article_likes?article_id=eq.'+encodeURIComponent(ARTICLE_ID)+'&select=likes',{headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY}});const d=await r.json();count.textContent=(d&&d[0]&&Number.isFinite(Number(d[0].likes)))?Number(d[0].likes):0;}catch(e){}}if(localStorage.getItem(likedKey)){btn.disabled=true;btn.textContent='♥ いいね済み';}btn.addEventListener('click',async()=>{if(localStorage.getItem(likedKey))return;btn.disabled=true;try{const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/add_like',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_article_id:ARTICLE_ID})});if(!r.ok)throw new Error();const d=await r.json();if(typeof d==='number')count.textContent=d;else await loadLike();localStorage.setItem(likedKey,'1');btn.textContent='♥ いいね済み';msg.textContent='ありがとうございます。';}catch(e){btn.disabled=false;msg.textContent='いいねを送信できませんでした。';}});loadLike();})();</script>
 </body></html>
+
