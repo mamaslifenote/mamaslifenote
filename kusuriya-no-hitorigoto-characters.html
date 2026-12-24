@@ -147,7 +147,9 @@ html:has(.character-entry:target),html:has(.character-entry>h3:target){scroll-be
 <section class="character-entry" id="characters-3-anshi" aria-labelledby="person-anshi"><h3 id="person-anshi">皇太后／安氏（アンシ）</h3>
 <p>先帝の妃で、現帝の実母です。先帝の死後は皇太后となりました。<br>
 阿多妃と同じころに男児を産んでおり、二人の赤子の取り替えが華瑞月の出自に関わっています。<br>
-自身の出産や先帝との関係について、作中で猫猫に語ります。</p></section>
+自身の出産や先帝との関係について、作中で猫猫に語ります。</p>
+<a class="kusuriya-figure-link" href="kusuriya-no-hitorigoto-anshi-family-tree.html" style="display:inline-flex;align-items:center;gap:12px;max-width:100%;color:#235C50;font-weight:700"><span class="kusuriya-thumb"><img src="kusuriya-anshi-family-tree.webp" width="2000" height="1760" alt="安氏を中心とした家系図" decoding="async" loading="lazy"><small class="kusuriya-thumb-credit">© Mama’s LIFE NOTE</small></span><span>皇太后の一族の家系図を見る →</span></a>
+</section>
 <h3>公主／鈴麗（リンリー）</h3>
 <p>現帝と玉葉妃の間に生まれた公主です。<br>
 幼いころに体調を崩しますが、猫猫が原因を指摘したことで回復します。<br>
@@ -421,4 +423,3 @@ html:has(.character-entry:target),html:has(.character-entry>h3:target){scroll-be
 </main>
 <script>(function(){const ARTICLE_ID='kusuriya-no-hitorigoto-characters';const SUPABASE_URL='https://bbyauxdtoorummtgnkzj.supabase.co';const SUPABASE_KEY='sb_publishable_8_Zj5218vMCffmxKOenXCA_K6VtrlPQ';const btn=document.getElementById('likeButton'),count=document.getElementById('likeCount'),msg=document.getElementById('likeMessage');const likedKey='liked:'+ARTICLE_ID;async function loadLike(){try{const r=await fetch(SUPABASE_URL+'/rest/v1/article_likes?article_id=eq.'+encodeURIComponent(ARTICLE_ID)+'&select=likes',{headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY}});const d=await r.json();count.textContent=(d&&d[0]&&Number.isFinite(Number(d[0].likes)))?Number(d[0].likes):0;}catch(e){}}if(localStorage.getItem(likedKey)){btn.disabled=true;btn.textContent='♥ いいね済み';}btn.addEventListener('click',async()=>{if(localStorage.getItem(likedKey))return;btn.disabled=true;try{const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/add_like',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_article_id:ARTICLE_ID})});if(!r.ok)throw new Error();const d=await r.json();if(typeof d==='number')count.textContent=d;else await loadLike();localStorage.setItem(likedKey,'1');btn.textContent='♥ いいね済み';msg.textContent='ありがとうございます。';}catch(e){btn.disabled=false;msg.textContent='いいねを送信できませんでした。';}});loadLike();})();</script>
 </body></html>
-
