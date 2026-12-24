@@ -1709,7 +1709,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/tags.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/blueberry-climax-20260905.html</loc>
@@ -2211,7 +2211,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-series.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-vol1-cover.png</ns1:loc>
     </ns1:image>
@@ -2230,6 +2230,7 @@
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-world-map.png</ns1:loc></ns1:image>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-chue-family-tree.webp</ns1:loc></ns1:image>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-muchin-family-tree-fixed.webp</ns1:loc></ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-anshi-family-tree.webp</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-namochi.html</loc>
@@ -2240,7 +2241,7 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-characters.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-maomao-saito-moon-poppy.webp</ns1:loc>
     </ns1:image>
@@ -2321,8 +2322,13 @@
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-muchin-family-tree.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-muchin-family-tree-fixed.webp</ns1:loc></ns1:image>
+  </url>
+  <url>
+    <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-anshi-family-tree.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-anshi-family-tree.webp</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-bouhi-movie.html</loc>
