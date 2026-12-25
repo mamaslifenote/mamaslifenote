@@ -2234,6 +2234,7 @@
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-rikuson-family-tree.webp</ns1:loc></ns1:image>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-gyokuen-family-tree-chue-revised.webp</ns1:loc></ns1:image>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-ra-family-tree.webp</ns1:loc></ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-u-family-tree.webp</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-namochi.html</loc>
@@ -2251,6 +2252,7 @@
     <ns1:image>
       <ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-shisui-family-tree-approved.webp</ns1:loc>
     </ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-u-family-tree.webp</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-vol1.html</loc>
@@ -2347,6 +2349,13 @@
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-ra-family-tree.html</loc>
     <lastmod>2026-12-25</lastmod>
     <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-ra-family-tree.webp</ns1:loc></ns1:image>
+  </url>
+  <url>
+    <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-u-family-tree.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-u-family-tree.webp</ns1:loc></ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-rishu-parents.webp</ns1:loc></ns1:image>
+    <ns1:image><ns1:loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-rishu-relationships.webp</ns1:loc></ns1:image>
   </url>
   <url>
     <loc>https://mamaslifenote.github.io/mamaslifenote/kusuriya-no-hitorigoto-bouhi-movie.html</loc>
