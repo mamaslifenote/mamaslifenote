@@ -72,7 +72,7 @@ footer{text-align:center;padding:28px 20px;border-top:1px solid #e9e5dc;color:#8
 <div class="info"><h2><a href="hanabishi-fusai-no-taimacho-series.html">花菱夫妻の退魔帖シリーズ</a></h2><p><span class="label">著者：</span>白川 紺子（しらかわ こうこ）</p><p><span class="label">第1巻発売日：</span>2022年09月13日</p><p class="summary"><span class="label">概要：</span>大正時代の東京を舞台に、侯爵令嬢・鈴子と花菱家当主・孝冬が、夫婦として怪異に向き合う和風幻想物語。</p></div>
 </article>
 <article class="book-card no-cover" data-date="2021-04-02">
-<div class="info"><h2><a href="sakamoto-days.html">SAKAMOTO DAYS（サカモトデイズ） <small>「完結」</small></a></h2><p><span class="label">著者：</span>鈴木祐斗（すずき ゆうと）</p><p><span class="label">第1巻発売日：</span>2021年04月02日</p><p class="summary"><span class="label">概要：</span>伝説の殺し屋から商店の店長になった坂本太郎。家族と仲間を守る戦いを、登場人物の所属歴と6つの相関図でたどります。</p></div>
+<div class="info"><h2><a href="sakamoto-days-series.html">SAKAMOTO DAYS（サカモトデイズ） <small>「完結」</small></a></h2><p><span class="label">著者：</span>鈴木祐斗（すずき ゆうと）</p><p><span class="label">第1巻発売日：</span>2021年04月02日</p><p class="summary"><span class="label">概要：</span>伝説の殺し屋から商店の店長になった坂本太郎。登場人物と6つの相関図、スラーの正体、アニメ版と原作漫画版を紹介します。</p></div>
 </article>
 <article class="book-card" data-date="2019-06-21">
 <img class="cover" src="kijin-gentosho.png" alt="鬼人幻燈抄 表紙">
@@ -119,3 +119,4 @@ footer{text-align:center;padding:28px 20px;border-top:1px solid #e9e5dc;color:#8
 })();
 </script>
 <script>(function(){const ARTICLE_ID='books-series';const SUPABASE_URL='https://bbyauxdtoorummtgnkzj.supabase.co';const SUPABASE_KEY='sb_publishable_8_Zj5218vMCffmxKOenXCA_K6VtrlPQ';const btn=document.getElementById('likeButton'),count=document.getElementById('likeCount'),msg=document.getElementById('likeMessage');const likedKey='liked:'+ARTICLE_ID;async function loadLike(){try{const r=await fetch(SUPABASE_URL+'/rest/v1/article_likes?article_id=eq.'+encodeURIComponent(ARTICLE_ID)+'&select=likes',{headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY}});const d=await r.json();count.textContent=(d&&d[0]&&Number.isFinite(Number(d[0].likes)))?Number(d[0].likes):0;}catch(e){}}if(localStorage.getItem(likedKey)){btn.disabled=true;btn.textContent='♥ いいね済み';}btn.addEventListener('click',async()=>{if(localStorage.getItem(likedKey))return;btn.disabled=true;try{const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/add_like',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_article_id:ARTICLE_ID})});if(!r.ok)throw new Error();const d=await r.json();if(typeof d==='number')count.textContent=d;else await loadLike();localStorage.setItem(likedKey,'1');btn.textContent='♥ いいね済み';msg.textContent='ありがとうございます。';}catch(e){btn.disabled=false;msg.textContent='いいねを送信できませんでした。';}});loadLike();})();</script></body></html>
+
