@@ -230,4 +230,45 @@
 </footer>
 </main>
 <script>(function(){const ARTICLE_ID='kusuriya-no-hitorigoto-hoso';const SUPABASE_URL='https://bbyauxdtoorummtgnkzj.supabase.co';const SUPABASE_KEY='sb_publishable_8_Zj5218vMCffmxKOenXCA_K6VtrlPQ';const btn=document.getElementById('likeButton'),count=document.getElementById('likeCount'),msg=document.getElementById('likeMessage');const likedKey='liked:'+ARTICLE_ID;async function loadLike(){try{const r=await fetch(SUPABASE_URL+'/rest/v1/article_likes?article_id=eq.'+encodeURIComponent(ARTICLE_ID)+'&select=likes',{headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY}});const d=await r.json();count.textContent=(d&&d[0]&&Number.isFinite(Number(d[0].likes)))?Number(d[0].likes):0;}catch(e){}}if(localStorage.getItem(likedKey)){btn.disabled=true;btn.textContent='♥ いいね済み';}btn.addEventListener('click',async()=>{if(localStorage.getItem(likedKey))return;btn.disabled=true;try{const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/add_like',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_article_id:ARTICLE_ID})});if(!r.ok)throw new Error();const d=await r.json();if(typeof d==='number')count.textContent=d;else await loadLike();localStorage.setItem(likedKey,'1');btn.textContent='♥ いいね済み';msg.textContent='ありがとうございます。';}catch(e){btn.disabled=false;msg.textContent='いいねを送信できませんでした。';}});loadLike();})();</script>
+
+<script>
+(() => {
+  const code = new URLSearchParams(location.search).get('series');
+  const index = ['en','fr','zh-Hant'].indexOf(code);
+  if (index < 0) return;
+  const home = ['en/the-apothecary-diaries.html','fr/les-carnets-de-l-apothicaire.html','zh-hant/kusuriya-series.html'][index];
+  const label = ['The Apothecary Diaries','Les Carnets de l’apothicaire','藥師少女的獨語系列'][index];
+  const routes = {"kusuriya-no-hitorigoto-temple.html": ["kusuriya-no-hitorigoto-temple.html", "kusuriya-no-hitorigoto-temple.html", "kusuriya-no-hitorigoto-temple.html"], "kusuriya-no-hitorigoto-characters.html": ["en/the-apothecary-diaries-characters.html", "fr/les-carnets-de-l-apothicaire-personnages.html", "zh-hant/kusuriya-characters.html"]};
+  for (const a of document.querySelectorAll('a[href]')) {
+    if (a.closest('.language-choice') || a.getAttribute('href').startsWith('#')) continue;
+    const url = new URL(a.href, location.href);
+    if (url.origin !== location.origin || new URL('.', url).href !== new URL('.', location.href).href) continue;
+    const file = url.pathname.split('/').pop();
+    if (file === 'kusuriya-no-hitorigoto-series.html') {
+      a.href = home;
+      a.hreflang = code;
+      a.lang = code;
+      const small = a.querySelector('small');
+      a.textContent = label;
+      if (small) {
+        small.textContent = ['Back to series','Retour à la série','返回系列一覽'][index];
+        a.prepend(small);
+      }
+    } else if (Object.hasOwn(routes,file) && a.closest('.book-navigation')) {
+      const dest = routes[file][index];
+      if (dest !== file) {
+        a.href = dest;
+        a.hreflang = code;
+        a.append(' (' + ['English','Français','繁體中文'][index] + ')');
+      } else {
+        url.searchParams.set('series',code);
+        a.href = url.href;
+      }
+    } else if (/^kusuriya-no-hitorigoto-[a-z0-9-]+\.html$/.test(file)) {
+      url.searchParams.set('series',code);
+      a.href = url.href;
+    }
+  }
+})();
+</script>
 </body></html>
