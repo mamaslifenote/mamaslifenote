@@ -111,7 +111,7 @@
   if (index < 0) return;
   const home = ['en/the-apothecary-diaries.html','fr/les-carnets-de-l-apothicaire.html','zh-hant/kusuriya-series.html'][index];
   const label = ['The Apothecary Diaries','Les Carnets de l’apothicaire','藥師少女的獨語系列'][index];
-  const routes = {"kusuriya-no-hitorigoto-imperial-family-tree.html": ["en/the-apothecary-diaries-imperial-family-tree.html", "fr/les-carnets-de-l-apothicaire-famille-imperiale.html", "kusuriya-no-hitorigoto-imperial-family-tree.html"], "kusuriya-no-hitorigoto-aduo-bloodline.html": ["en/the-apothecary-diaries-ah-duo-ancestry.html", "fr/les-carnets-de-l-apothicaire-origines-ah-duo.html", "kusuriya-no-hitorigoto-aduo-bloodline.html"]};
+  const routes = {"kusuriya-no-hitorigoto-imperial-family-tree.html": ["en/the-apothecary-diaries-imperial-family-tree.html", "fr/les-carnets-de-l-apothicaire-famille-imperiale.html", "zh-hant/kusuriya-imperial-family-tree.html"], "kusuriya-no-hitorigoto-aduo-bloodline.html": ["en/the-apothecary-diaries-ah-duo-ancestry.html", "fr/les-carnets-de-l-apothicaire-origines-ah-duo.html", "kusuriya-no-hitorigoto-aduo-bloodline.html"]};
   for (const a of document.querySelectorAll('a[href]')) {
     if (a.closest('.language-choice') || a.getAttribute('href').startsWith('#')) continue;
     const url = new URL(a.href, location.href);
