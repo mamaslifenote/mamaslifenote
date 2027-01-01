@@ -460,7 +460,7 @@ html:has(.character-entry:target),html:has(.character-entry>h3:target){scroll-be
   if (index < 0) return;
   const home = ['en/the-apothecary-diaries.html','fr/les-carnets-de-l-apothicaire.html','zh-hant/kusuriya-series.html'][index];
   const label = ['The Apothecary Diaries','Les Carnets de l’apothicaire','藥師少女的獨語系列'][index];
-  const routes = {"kusuriya-no-hitorigoto-hoso.html": ["kusuriya-no-hitorigoto-hoso.html", "kusuriya-no-hitorigoto-hoso.html", "kusuriya-no-hitorigoto-hoso.html"], "kusuriya-no-hitorigoto-namochi.html": ["en/the-apothecary-diaries-named-clans.html", "fr/les-carnets-de-l-apothicaire-clans.html", "zh-hant/kusuriya-namochi.html"]};
+  const routes = {"kusuriya-no-hitorigoto-hoso.html": ["en/the-apothecary-diaries-smallpox.html", "fr/les-carnets-de-l-apothicaire-variole.html", "zh-hant/kusuriya-hoso.html"], "kusuriya-no-hitorigoto-namochi.html": ["en/the-apothecary-diaries-named-clans.html", "fr/les-carnets-de-l-apothicaire-clans.html", "zh-hant/kusuriya-namochi.html"]};
   for (const a of document.querySelectorAll('a[href]')) {
     if (a.closest('.language-choice') || a.getAttribute('href').startsWith('#')) continue;
     const url = new URL(a.href, location.href);
