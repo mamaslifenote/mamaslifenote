@@ -431,7 +431,7 @@
   if (index < 0) return;
   const home = ['en/the-apothecary-diaries.html','fr/les-carnets-de-l-apothicaire.html','zh-hant/kusuriya-series.html'][index];
   const label = ['The Apothecary Diaries','Les Carnets de l’apothicaire','藥師少女的獨語系列'][index];
-  const routes = {"kusuriya-no-hitorigoto-world-map.html": ["en/the-apothecary-diaries-world-map.html", "fr/les-carnets-de-l-apothicaire-carte-du-monde.html", "kusuriya-no-hitorigoto-world-map.html"], "kusuriya-no-hitorigoto-muchin-family-tree.html": ["en/the-apothecary-diaries-muchin-family-tree.html", "fr/les-carnets-de-l-apothicaire-muchin.html", "kusuriya-no-hitorigoto-muchin-family-tree.html"]};
+  const routes = {"kusuriya-no-hitorigoto-world-map.html": ["en/the-apothecary-diaries-world-map.html", "fr/les-carnets-de-l-apothicaire-carte-du-monde.html", "zh-hant/kusuriya-world-map.html"], "kusuriya-no-hitorigoto-muchin-family-tree.html": ["en/the-apothecary-diaries-muchin-family-tree.html", "fr/les-carnets-de-l-apothicaire-muchin.html", "kusuriya-no-hitorigoto-muchin-family-tree.html"]};
   for (const a of document.querySelectorAll('a[href]')) {
     if (a.closest('.language-choice') || a.getAttribute('href').startsWith('#')) continue;
     const url = new URL(a.href, location.href);
