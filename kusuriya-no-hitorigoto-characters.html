@@ -467,6 +467,7 @@ html:has(.character-entry:target),html:has(.character-entry>h3:target){scroll-be
     if (url.origin !== location.origin || new URL('.', url).href !== new URL('.', location.href).href) continue;
     const file = url.pathname.split('/').pop();
     if (file === 'kusuriya-no-hitorigoto-temple.html') { a.href = ["en/the-apothecary-diaries-shrine-of-choosing.html", "fr/les-carnets-de-l-apothicaire-sanctuaire-du-choix.html", "zh-hant/kusuriya-temple.html"][index]; a.hreflang = code; continue; }
+    if (file === 'kusuriya-no-hitorigoto-locust.html') { a.href = ["en/the-apothecary-diaries-locusts.html", "fr/les-carnets-de-l-apothicaire-criquets.html", "zh-hant/kusuriya-locust.html"][index]; a.hreflang = code; continue; }
     if (file === 'kusuriya-no-hitorigoto-series.html') {
       a.href = home;
       a.hreflang = code;
