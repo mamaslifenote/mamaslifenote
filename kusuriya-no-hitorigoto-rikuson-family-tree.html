@@ -492,6 +492,7 @@
     if (url.origin !== location.origin || new URL('.', url).href !== new URL('.', location.href).href) continue;
     const file = url.pathname.split('/').pop();
     if (file === 'kusuriya-no-hitorigoto-locust.html') { a.href = ["en/the-apothecary-diaries-locusts.html", "fr/les-carnets-de-l-apothicaire-criquets.html", "zh-hant/kusuriya-locust.html"][index]; a.hreflang = code; continue; }
+    if (file === 'kusuriya-no-hitorigoto-kazeyomi.html') { a.href = ["en/the-apothecary-diaries-windreaders.html", "fr/les-carnets-de-l-apothicaire-lecteurs-du-vent.html", "zh-hant/kusuriya-kazeyomi.html"][index] + url.hash; a.hreflang = code; continue; }
     if (file === 'kusuriya-no-hitorigoto-series.html') {
       a.href = home;
       a.hreflang = code;
