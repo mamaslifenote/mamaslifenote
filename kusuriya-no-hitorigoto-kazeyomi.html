@@ -252,7 +252,7 @@
   if (index < 0) return;
   const home = ['en/the-apothecary-diaries.html','fr/les-carnets-de-l-apothicaire.html','zh-hant/kusuriya-series.html'][index];
   const label = ['The Apothecary Diaries','Les Carnets de l’apothicaire','藥師少女的獨語系列'][index];
-  const routes = {"kusuriya-no-hitorigoto-mi-clan.html": ["kusuriya-no-hitorigoto-mi-clan.html", "kusuriya-no-hitorigoto-mi-clan.html", "kusuriya-no-hitorigoto-mi-clan.html"], "kusuriya-no-hitorigoto-bainyang.html": ["en/the-apothecary-diaries-white-lady.html", "fr/les-carnets-de-l-apothicaire-dame-blanche.html", "zh-hant/kusuriya-bainyang.html"]};
+  const routes = {"kusuriya-no-hitorigoto-mi-clan.html": ["en/the-apothecary-diaries-snake-clan.html", "fr/les-carnets-de-l-apothicaire-clan-du-serpent.html", "zh-hant/kusuriya-mi-clan.html"], "kusuriya-no-hitorigoto-bainyang.html": ["en/the-apothecary-diaries-white-lady.html", "fr/les-carnets-de-l-apothicaire-dame-blanche.html", "zh-hant/kusuriya-bainyang.html"]};
   for (const a of document.querySelectorAll('a[href]')) {
     if (a.closest('.language-choice') || a.getAttribute('href').startsWith('#')) continue;
     const url = new URL(a.href, location.href);

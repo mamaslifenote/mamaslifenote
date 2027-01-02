@@ -185,6 +185,7 @@
     const url = new URL(a.href, location.href);
     if (url.origin !== location.origin || new URL('.', url).href !== new URL('.', location.href).href) continue;
     const file = url.pathname.split('/').pop();
+    if (file === 'kusuriya-no-hitorigoto-mi-clan.html') { a.href = ["en/the-apothecary-diaries-snake-clan.html", "fr/les-carnets-de-l-apothicaire-clan-du-serpent.html", "zh-hant/kusuriya-mi-clan.html"][index] + url.hash; a.hreflang = code; continue; }
     if (file === 'kusuriya-no-hitorigoto-series.html') {
       a.href = home;
       a.hreflang = code;
